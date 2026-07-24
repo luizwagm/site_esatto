@@ -284,6 +284,10 @@ p { text-wrap: pretty; }
 
 /* --------------------------- 12. CONTATO --------------------------------- */
 .contact-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: var(--sp-2xl); align-items: start; }
+/* itens de grid nascem com min-width:auto e não encolhem abaixo do próprio
+   conteúdo — no mobile isso fazia o formulário estourar a lateral. min-width:0
+   deixa a coluna 1fr encolher e o conteúdo reflui dentro dela. */
+.contact-grid > *, .form-grid, .form-grid--2, .field { min-width: 0; }
 .form-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: clamp(1.25rem, 3vw, 2.25rem); box-shadow: var(--sh-md); }
 .form-grid { display: grid; gap: var(--sp-md); }
 .form-grid--2 { grid-template-columns: 1fr 1fr; }
@@ -310,9 +314,11 @@ p { text-wrap: pretty; }
 }
 a.contact-tile:hover { transform: translateY(-3px); border-color: var(--mint-500); }
 .contact-tile__icon { width: 48px; height: 48px; display: grid; place-items: center; background: var(--mint-100); color: var(--mint-600); border-radius: var(--r-sm); flex-shrink: 0; }
+/* o bloco de texto do tile precisa poder encolher e o e-mail longo precisa
+   quebrar — senão o card estoura a lateral no mobile */
+.contact-tile > span:last-child { min-width: 0; }
 .contact-tile__label { font-size: var(--step--1); color: var(--dim); }
-.contact-tile__value { font-weight: 700; color: var(--navy-700); }
-.map-embed { border: 0; width: 100%; aspect-ratio: 16 / 10; border-radius: var(--r-md); box-shadow: var(--sh-sm); }
+.contact-tile__value { font-weight: 700; color: var(--navy-700); overflow-wrap: anywhere; }
 
 /* --------------------------- 13. CTA BAND -------------------------------- */
 .cta-band {
