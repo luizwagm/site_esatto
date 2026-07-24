@@ -1,0 +1,14 @@
+{
+  "name": "Esatto Modelagem",
+  "short_name": "Esatto",
+  "description": "Modelagem de roupas sob medida para confecções de Caruaru e região.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fc",
+  "theme_color": "#1d2270",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

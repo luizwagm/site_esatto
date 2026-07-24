@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Estamos atualizando — Esatto Modelagem</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <style>
+    /* CSS embutido de propósito: se o app estiver fora do ar, o styles.css
+       também não é servido — a página precisa se sustentar sozinha. */
+    *{box-sizing:border-box;margin:0}
+    body{min-height:100vh;display:grid;place-items:center;padding:2rem;
+      font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1d2270;
+      background:radial-gradient(900px 500px at 80% -10%,rgba(43,227,140,.14),transparent 60%),#f7f8fc}
+    .caixa{width:min(520px,100%);background:#fff;border-radius:24px;padding:clamp(2rem,5vw,3rem);
+      text-align:center;box-shadow:0 24px 60px rgba(29,34,112,.14);border:1px solid #e7e9f5}
+    .mark{width:64px;height:64px;margin:0 auto 1.4rem;display:grid;place-items:center;border-radius:16px;
+      background:#1d2270;color:#2be38c;font-weight:800;font-size:1.6rem}
+    h1{font-size:clamp(1.5rem,4vw,2rem);margin-bottom:.6rem}
+    h1 em{font-style:normal;color:#2be38c}
+    p{color:#5b6079;font-size:1.05rem}
+    .marca{margin-top:2rem;padding-top:1.3rem;border-top:1px solid #eceef7;
+      font-weight:700;letter-spacing:.02em;color:#1d2270}
+    .pulso{animation:p 2.4s ease-in-out infinite}
+    @keyframes p{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.8;transform:scale(.96)}}
+    @media(prefers-reduced-motion:reduce){.pulso{animation:none}}
+  </style>
+</head>
+<body>
+  <main class="caixa">
+    <div class="mark pulso">e</div>
+    <h1>Estamos <em>atualizando</em> o site</h1>
+    <p>Voltamos em instantes. Se precisar falar agora, chame no Instagram <b>@esattomodelagem</b>.</p>
+    <p class="marca">Esatto Modelagem</p>
+  </main>
+</body>
+</html>

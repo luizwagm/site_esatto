@@ -1,0 +1,23 @@
+# --------------------------------------------------------------------------
+# Banco de dados — NUNCA versionar.
+# É o conteúdo vivo do site (textos, serviços, portfólio, depoimentos) e guarda
+# o hash da senha do painel. Versionar significa (a) publicar esse segredo no
+# repositório e (b) um `git pull` em produção sobrescrever o banco do cliente.
+# --------------------------------------------------------------------------
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Imagens enviadas pelo painel em produção — pertencem ao servidor, não ao repo.
+assets/img/uploads/
+
+# Backups do banco gerados pelo deploy.sh
+backups/
+
+# Sistema / editor
+Thumbs.db
+.DS_Store
+*.log
+node_modules/

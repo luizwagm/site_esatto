@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Esatto">
+  <rect width="80" height="80" rx="20" fill="#1d2270"/>
+  <g transform="translate(16,12)">
+    <path d="M14 10 C20 4 26 4 32 10 L46 16 L42 34 L44 56 L8 56 L10 34 L6 16 Z"
+          fill="#2be38c" opacity="0.9" transform="translate(6,4) rotate(4 26 30)"/>
+    <path d="M14 8 C20 2 26 2 32 8 L46 14 L42 30 L44 54 L8 54 L10 30 L6 14 Z"
+          fill="#1d2270" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round"/>
+    <line x1="23" y1="14" x2="23" y2="48" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="1 6" stroke-linecap="round"/>
+  </g>
+</svg>

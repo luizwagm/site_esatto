@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 92" role="img" aria-label="Esatto Modelagens">
+  <!-- Ícone: molde com costura tracejada -->
+  <g transform="translate(8,12)">
+    <path d="M14 10 C20 4 26 4 32 10 L46 16 L42 34 L44 62 L8 62 L10 34 L6 16 Z"
+          fill="#2be38c" opacity="0.9" transform="translate(8,4) rotate(4 26 33)"/>
+    <path d="M14 8 C20 2 26 2 32 8 L46 14 L42 32 L44 60 L8 60 L10 32 L6 14 Z"
+          fill="#ffffff" stroke="#1d2270" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="23" y1="14" x2="23" y2="54" stroke="#1d2270" stroke-width="2.4" stroke-dasharray="1 6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="76" y="34" font-family="'Quicksand','Arial Rounded MT Bold',sans-serif" font-size="15" font-weight="700" letter-spacing="5.5" fill="#1d2270">MODELAGENS</text>
+  <text x="73" y="76" font-family="'Quicksand','Arial Rounded MT Bold',sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#1d2270">esa<tspan fill="#1d2270">tt</tspan>o</text>
+  <!-- ponto verde no "o" -->
+  <circle cx="245.5" cy="61" r="7.5" fill="#2be38c"/>
+  <!-- ® -->
+  <text x="262" y="46" font-family="'Quicksand',sans-serif" font-size="12" font-weight="700" fill="#1d2270">®</text>
+</svg>
